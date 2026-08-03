@@ -5,7 +5,7 @@ on:
     branches:
       - lesson-5
 jobs:
-   security_test:
+  security_test:
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -21,7 +21,6 @@ jobs:
         with:
           fail_on_warnings: 'yes'
   build_and_test:
-    needs: [security_test]
     runs-on: ubuntu-latest
     defaults:
       run:
